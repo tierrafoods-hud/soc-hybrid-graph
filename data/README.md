@@ -51,7 +51,7 @@ profile (`profile_id`). Rows with missing values are removed by the modelling sc
 | `slopemean` | mean terrain slope at the profile location | as in source layer |
 | `bedrock` | bedrock type | – |
 | `cfr` | coarse fragments | % volume |
-| `temperature`, `precipitation` | monthly mean climate at the profile location | °C, mm |
+| `temperature`, `precipitation` | monthly mean climate; values vary by sampling month, not by profile location | °C, mm |
 | `ecoregion_type`, `zone_number`, `zone_name` | CONABIO biotic region | – |
 | `landcover` | MODIS IGBP land-cover class | – |
 
